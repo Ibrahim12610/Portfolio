@@ -6,7 +6,7 @@ export default function NotFound() {
       <p className="text-[11px] font-medium uppercase tracking-[0.22em] text-muted-foreground">
         Missing
       </p>
-      <h1 className="mt-3 text-5xl font-light uppercase tracking-[0.04em]">
+      <h1 className="mt-3 text-[clamp(2rem,8vw,3rem)] font-light uppercase leading-tight tracking-[0.04em]">
         That page is not here
         <span className="text-mark">.</span>
       </h1>

@@ -20,11 +20,11 @@ export default function ContactPage() {
 
   return (
     <main className="mx-auto w-full max-w-6xl px-5 py-14 sm:px-8 md:py-20">
-      <h1 className="text-[clamp(2.7rem,8vw,5.5rem)] font-light uppercase leading-[0.92] tracking-[0.045em]">
+      <h1 className="text-[clamp(2.15rem,10vw,5.5rem)] font-light uppercase leading-[0.95] tracking-[0.04em] sm:leading-[0.92] sm:tracking-[0.045em]">
         Reaching Me
         <span className="text-mark">.</span>
       </h1>
-      <p className="mt-8 max-w-xl text-[17px] font-light leading-8 md:text-lg">
+      <p className="mt-8 max-w-xl text-base font-light leading-7 sm:text-[17px] sm:leading-8 md:text-lg">
         {profile.contactNote}
       </p>
 
@@ -35,7 +35,7 @@ export default function ContactPage() {
           </p>
           <a
             href={`mailto:${profile.email}`}
-            className="mt-3 block w-fit text-[clamp(1.5rem,4vw,2.4rem)] font-medium tracking-tight underline-offset-4 hover:text-mark hover:underline"
+            className="mt-3 block max-w-full break-words text-[clamp(1.15rem,5.4vw,2.4rem)] font-medium tracking-tight underline-offset-4 hover:text-mark hover:underline"
           >
             {profile.email}
           </a>
