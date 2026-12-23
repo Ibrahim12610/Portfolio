@@ -127,9 +127,11 @@
     @apply font-sans;
     color-scheme: dark;
     cursor: var(--cursor-cyber);
+    overflow-x: clip;
   }
   body {
     @apply bg-background text-foreground;
+    text-wrap: pretty;
   }
   a,
   a:hover,

@@ -22,7 +22,7 @@ function currentTab(pathname: string) {
 }
 
 const tabClass = (isActive: boolean) =>
-  `border-b pb-0.5 text-[12px] font-medium uppercase tracking-[0.18em] transition-colors hover:border-mark ${
+  `inline-flex min-h-11 items-center border-b pb-0.5 text-[12px] font-medium uppercase tracking-[0.18em] transition-colors hover:border-mark sm:min-h-0 ${
     isActive ? "border-mark" : "border-transparent"
   }`;
 
@@ -41,7 +41,7 @@ export function SiteHeader() {
           <span className="text-mark">.</span>
         </Link>
         <nav aria-label="Primary">
-          <ul className="flex flex-wrap gap-x-6 gap-y-2">
+          <ul className="flex flex-wrap gap-x-6 gap-y-1">
             {tabs.map((tab) => {
               const isActive = active === tab.id;
               return (

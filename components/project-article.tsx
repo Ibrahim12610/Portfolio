@@ -38,14 +38,14 @@ export function ProjectArticle({
       >
         {kind}
       </p>
-      <h1 className="mt-3 max-w-4xl text-[clamp(2.4rem,6vw,4.5rem)] font-medium uppercase leading-[0.92] tracking-[0.03em]">
+      <h1 className="mt-3 max-w-4xl text-[clamp(1.85rem,8vw,4.5rem)] font-medium uppercase leading-[0.95] tracking-[0.03em] sm:leading-[0.92]">
         {project.title}
       </h1>
-      <p className="mt-5 max-w-2xl text-xl font-light leading-8 text-muted-foreground sm:text-[1.35rem] sm:leading-9">
+      <p className="mt-5 max-w-2xl text-lg font-light leading-7 text-muted-foreground sm:text-[1.35rem] sm:leading-9">
         {project.subtitle}
       </p>
 
-      <dl className="mt-10 grid grid-cols-2 gap-x-6 gap-y-8 border-y border-border py-8 md:grid-cols-5">
+      <dl className="mt-10 grid grid-cols-1 gap-x-6 gap-y-6 border-y border-border py-8 min-[420px]:grid-cols-2 md:grid-cols-5 md:gap-y-8">
         {facts(project).map(([label, value]) => (
           <div key={label}>
             <dt className="text-[11px] font-medium uppercase tracking-[0.16em] text-muted-foreground">
@@ -79,7 +79,7 @@ export function ProjectArticle({
             Summary
             <span className="text-mark">.</span>
           </h2>
-          <p className="mt-4 text-[17px] font-light leading-8">
+          <p className="mt-4 text-base font-light leading-7 sm:text-[17px] sm:leading-8">
             <RichText text={project.summary} />
           </p>
         </section>
@@ -142,7 +142,7 @@ export function ProjectArticle({
             {project.designGoals.map((goal, index) => (
               <li
                 key={goal}
-                className="grid grid-cols-[auto_1fr] gap-4 border-t border-border py-4 text-[17px] font-light leading-7"
+                className="grid grid-cols-[auto_1fr] gap-4 border-t border-border py-4 text-base font-light leading-7 sm:text-[17px]"
               >
                 <span className="pt-1 text-[11px] font-medium tracking-[0.16em] text-mark">
                   {String(index + 1).padStart(2, "0")}
@@ -187,7 +187,7 @@ export function ProjectArticle({
                   {section.paragraphs?.map((paragraph) => (
                     <p
                       key={paragraph}
-                      className="mt-4 text-[17px] font-light leading-8 first:mt-0"
+                      className="mt-4 text-base font-light leading-7 first:mt-0 sm:text-[17px] sm:leading-8"
                     >
                       <RichText text={paragraph} />
                     </p>
@@ -197,7 +197,7 @@ export function ProjectArticle({
                       {section.bullets.map((item) => (
                         <li
                           key={item}
-                          className="grid grid-cols-[auto_1fr] gap-3 text-[17px] font-light leading-7"
+                          className="grid grid-cols-[auto_1fr] gap-3 text-base font-light leading-7 sm:text-[17px]"
                         >
                           <span
                             className="mt-2.5 size-1.5 bg-mark"

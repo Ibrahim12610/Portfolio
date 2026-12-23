@@ -76,7 +76,7 @@ export function Portrait({ src, name }: { src: string; name: string }) {
         onFocus={() => setAwake(true)}
         onBlur={rest}
         onClick={sayHi}
-        className="cursor-cyber group relative block aspect-square w-[clamp(10.5rem,42vw,24rem)] rounded-full focus-visible:outline-none"
+        className="cursor-cyber group relative block aspect-square w-[min(14.5rem,68vw)] rounded-full focus-visible:outline-none md:w-[clamp(10.5rem,42vw,24rem)]"
       >
         <span
           className="pointer-events-none absolute inset-0"
@@ -122,7 +122,7 @@ export function Portrait({ src, name }: { src: string; name: string }) {
             alt=""
             fill
             priority
-            sizes="384px"
+            sizes="(min-width: 768px) 384px, 232px"
             className="object-cover"
             style={{
               transform: still
