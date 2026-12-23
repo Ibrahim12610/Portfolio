@@ -36,7 +36,10 @@ export default function HomePage() {
         <section id="about" className="mt-16 scroll-mt-24 md:mt-32">
           <SectionLabel>About</SectionLabel>
           <div className="mt-8 flex flex-col gap-10 md:flex-row md:items-center md:gap-16">
-            <div className="flex w-full min-w-0 max-w-xl flex-col gap-5">
+            <div className="flex justify-center md:order-2 md:justify-start">
+              <Portrait src={site.profile.portrait} name={site.profile.name} />
+            </div>
+            <div className="flex w-full min-w-0 max-w-xl flex-col gap-5 md:order-1">
               {site.profile.about.map((paragraph) => (
                 <p
                   key={paragraph}
@@ -45,9 +48,6 @@ export default function HomePage() {
                   <RichText text={paragraph} />
                 </p>
               ))}
-            </div>
-            <div className="flex justify-center md:justify-start">
-              <Portrait src={site.profile.portrait} name={site.profile.name} />
             </div>
           </div>
         </section>
